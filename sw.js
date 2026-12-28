@@ -1,5 +1,5 @@
 // Bei jeder Änderung an der App VERSION erhöhen, sonst sehen die Handys das Update nicht.
-const VERSION = 1;
+const VERSION = 2;
 const APP = 'tuffo-app-v' + VERSION;
 const FONTS = 'tuffo-fonts';
 const FILES = ['./', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
