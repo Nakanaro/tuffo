@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" media="(prefers-color-scheme:light)" content="#d2201f">
 <meta name="theme-color" media="(prefers-color-scheme:dark)" content="#a5181a">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#151213);--ink:light-dark(#1b1516,#f6efef);--mut:light-dark(#685c5d,#b5a7a8);--line:light-dark(#e3d9d9,#3a3032);--soft:light-dark(#f7f1f0,#221c1d);--red:light-dark(#d2201f,#a5181a);--deep:light-dark(#7c0c10,#560a0d);--btn:light-dark(#1b1516,#fff);--btnink:light-dark(#fff,#1b1516);--link:light-dark(#b01516,#ff8d86)}
@@ -154,6 +154,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;ba
 </section>
 </main>
 <style>
+body{padding-bottom:env(safe-area-inset-bottom,0px)}#stage{padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 #upd{position:fixed;inset:auto 0 0;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 20px calc(8px + env(safe-area-inset-bottom));background:var(--btn);color:var(--btnink);font-weight:600}
 #upd button{flex:none;border-radius:22px;padding:0 18px;background:var(--red);color:var(--on);font-weight:600}
 </style>
